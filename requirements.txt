@@ -1,0 +1,12 @@
+# версии, с которыми получены результаты отчёта
+unstructured[docx,odt,md]==0.27.39
+pypandoc-binary==1.17
+pymupdf4llm==2.2
+beautifulsoup4==4.15.0
+langchain-text-splitters==1.2.0
+sentence-transformers==6.3.0
+sentencepiece==0.2.3
+faiss-cpu==1.16.1
+bm25s==0.3.17
+PyStemmer==3.2.1
+ranx==0.3.21
